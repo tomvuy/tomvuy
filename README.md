@@ -1,4 +1,4 @@
-### Hello I'm [Nama Kamu] 👋
+### Hello I'm Toomsx_x 👋
 
 <p>
   <a href="https://twitter.com">
@@ -16,29 +16,13 @@
   <img src="https://komarev.com" alt="Profile Views" />
 </p>
 
-I ❤️ **[Bidang Keahlian Kamu, misal: Front-end Development]**!
+I ❤️ **[Front end and backend developer]**!
 
-👨‍💻 *[Deskripsi singkat profesi kamu, misal: Fullstack Developer & UI/UX Enthusiast]*
+👨‍💻 *[Fullstack Developer & UI/UX Enthusiast]*
 
-👋 **[Keahlian 1]** | 💻 **[Keahlian 2]** | ☕ **Coffee lover** | 🎮 **[Hobi Kamu]**
+👋 **[Turu]** | 💻 **[ngoding]** | ☕ **Coffee lover** | 🎮 **[scroll fesnuk]**
 
 🔭 *Saat ini sedang fokus membangun beberapa proyek menarik di bawah ini.*
-
----
-
-### Currently working on
-
-<p>
-  <a href="https://link-proyek-atau-repo-kamu-1.com">
-    <img src="https://bookmark.style" alt="Project 1" />
-  </a>
-</p>
-
-<p>
-  <a href="https://link-proyek-atau-repo-kamu-2.com">
-    <img src="https://bookmark.style" alt="Project 2" />
-  </a>
-</p>
 
 ---
 
